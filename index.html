@@ -6,12 +6,42 @@
   <title>Fronteando</title>
 </head>
 <body>
-  <h1>Datos curiosos sobre HTML</h1>
-  <ol>
-    <li>HTML fue creado por Tim Berners-Lee en 1991 como un lenguaje simple para compartir documentos en la web.</li>
-    <li>Las siglas HTML significan <em>HyperText Markup Language</em> (Lenguaje de Marcado de Hipertexto).</li>
-    <li>El elemento más usado en toda la web es <code>&lt;div&gt;</code>, aunque no tiene ningún significado semántico por sí solo.</li>
-    <li>HTML5, lanzado en 2014, introdujo elementos semánticos como <code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code> y <code>&lt;article&gt;</code> para darle más significado a la estructura de las páginas.</li>
-  </ol>
+
+  <nav>
+    <ul>
+      <li><a href="#curiosidades">Curiosidades</a></li>
+      <li><a href="#galeria">Galería</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="curiosidades">
+      <h1>Datos curiosos sobre HTML</h1>
+      <ol>
+        <li>HTML fue creado por Tim Berners-Lee en 1991 como un lenguaje simple para compartir documentos en la web.</li>
+        <li>Las siglas HTML significan <em>HyperText Markup Language</em> (Lenguaje de Marcado de Hipertexto).</li>
+        <li>El elemento más usado en toda la web es <code>&lt;div&gt;</code>, aunque no tiene ningún significado semántico por sí solo.</li>
+        <li>HTML5, lanzado en 2014, introdujo elementos semánticos como <code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code> y <code>&lt;article&gt;</code> para darle más significado a la estructura de las páginas.</li>
+      </ol>
+    </section>
+
+    <section id="galeria">
+      <h2>Galería</h2>
+
+      <figure>
+        <img src="assets/images/html_berners_lee.png" alt="Tim Berners-Lee creando la Web en 1991" width="400">
+        <figcaption>Tim Berners-Lee creando la Web en 1991</figcaption>
+      </figure>
+
+      <figure>
+        <img src="assets/images/html5_semantic.png" alt="HTML5 y sus etiquetas semánticas" width="400">
+        <figcaption>HTML5 y sus etiquetas semánticas</figcaption>
+      </figure>
+
+    </section>
+
+  </main>
+
 </body>
 </html>
