@@ -24,14 +24,101 @@
     <h2>Etiquetas HTML y sus atributos</h2>
 
     <h3>Clasificación de etiquetas</h3>
-    <ul>
-      <li><strong>Estructura:</strong> <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;footer&gt;</code>, <code>&lt;section&gt;</code></li>
-      <li><strong>Texto:</strong> <code>&lt;h1&gt;</code>–<code>&lt;h6&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;code&gt;</code></li>
-      <li><strong>Listas:</strong> <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code></li>
-      <li><strong>Multimedia:</strong> <code>&lt;img&gt;</code>, <code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code></li>
-      <li><strong>Tablas:</strong> <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code></li>
-      <li><strong>Formularios:</strong> <code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;label&gt;</code></li>
-    </ul>
+
+    <h4>Etiquetas Comunes</h4>
+    <p>Etiquetas de uso cotidiano en cualquier proyecto web moderno.</p>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Descripción</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><code>&lt;html&gt;</code></td><td>Raíz del documento HTML</td></tr>
+        <tr><td><code>&lt;head&gt;</code></td><td>Metadatos del documento (no visible)</td></tr>
+        <tr><td><code>&lt;body&gt;</code></td><td>Contenido visible de la página</td></tr>
+        <tr><td><code>&lt;title&gt;</code></td><td>Título de la pestaña del navegador</td></tr>
+        <tr><td><code>&lt;meta&gt;</code></td><td>Metadatos como charset o viewport</td></tr>
+        <tr><td><code>&lt;link&gt;</code></td><td>Vincula recursos externos (ej. CSS)</td></tr>
+        <tr><td><code>&lt;script&gt;</code></td><td>Incluye o define código JavaScript</td></tr>
+        <tr><td><code>&lt;div&gt;</code></td><td>Contenedor de bloque genérico</td></tr>
+        <tr><td><code>&lt;span&gt;</code></td><td>Contenedor en línea genérico</td></tr>
+        <tr><td><code>&lt;h1&gt;</code>–<code>&lt;h6&gt;</code></td><td>Encabezados de nivel 1 a 6</td></tr>
+        <tr><td><code>&lt;p&gt;</code></td><td>Párrafo de texto</td></tr>
+        <tr><td><code>&lt;a&gt;</code></td><td>Enlace o hipervínculo</td></tr>
+        <tr><td><code>&lt;img&gt;</code></td><td>Imagen</td></tr>
+        <tr><td><code>&lt;ul&gt;</code> / <code>&lt;ol&gt;</code></td><td>Lista desordenada / ordenada</td></tr>
+        <tr><td><code>&lt;li&gt;</code></td><td>Ítem de lista</td></tr>
+        <tr><td><code>&lt;form&gt;</code></td><td>Formulario de entrada de datos</td></tr>
+        <tr><td><code>&lt;input&gt;</code></td><td>Campo de entrada de datos</td></tr>
+        <tr><td><code>&lt;button&gt;</code></td><td>Botón interactivo</td></tr>
+        <tr><td><code>&lt;label&gt;</code></td><td>Etiqueta descriptiva de un campo</td></tr>
+        <tr><td><code>&lt;table&gt;</code> / <code>&lt;tr&gt;</code> / <code>&lt;td&gt;</code></td><td>Tabla, fila y celda de datos</td></tr>
+        <tr><td><code>&lt;header&gt;</code></td><td>Cabecera de página o sección</td></tr>
+        <tr><td><code>&lt;nav&gt;</code></td><td>Bloque de navegación</td></tr>
+        <tr><td><code>&lt;main&gt;</code></td><td>Contenido principal de la página</td></tr>
+        <tr><td><code>&lt;section&gt;</code></td><td>Sección temática del contenido</td></tr>
+        <tr><td><code>&lt;footer&gt;</code></td><td>Pie de página o sección</td></tr>
+        <tr><td><code>&lt;strong&gt;</code></td><td>Texto de importancia semántica (negrita)</td></tr>
+        <tr><td><code>&lt;em&gt;</code></td><td>Texto con énfasis semántico (cursiva)</td></tr>
+        <tr><td><code>&lt;br&gt;</code></td><td>Salto de línea</td></tr>
+        <tr><td><code>&lt;hr&gt;</code></td><td>Línea horizontal separadora</td></tr>
+      </tbody>
+    </table>
+
+    <h4>Etiquetas No Comunes</h4>
+    <p>Etiquetas válidas en HTML5 pero de uso situacional o especializado.</p>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Descripción</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><code>&lt;details&gt;</code></td><td>Widget desplegable con contenido ocultable</td></tr>
+        <tr><td><code>&lt;summary&gt;</code></td><td>Título visible del elemento &lt;details&gt;</td></tr>
+        <tr><td><code>&lt;dialog&gt;</code></td><td>Cuadro de diálogo o modal nativo</td></tr>
+        <tr><td><code>&lt;datalist&gt;</code></td><td>Lista de opciones sugeridas para un &lt;input&gt;</td></tr>
+        <tr><td><code>&lt;output&gt;</code></td><td>Resultado de un cálculo o acción de formulario</td></tr>
+        <tr><td><code>&lt;progress&gt;</code></td><td>Barra de progreso de una tarea</td></tr>
+        <tr><td><code>&lt;meter&gt;</code></td><td>Medición escalar dentro de un rango conocido</td></tr>
+        <tr><td><code>&lt;mark&gt;</code></td><td>Texto resaltado o marcado visualmente</td></tr>
+        <tr><td><code>&lt;time&gt;</code></td><td>Fecha u hora con semántica legible por máquinas</td></tr>
+        <tr><td><code>&lt;abbr&gt;</code></td><td>Abreviatura con su forma extendida en title</td></tr>
+        <tr><td><code>&lt;cite&gt;</code></td><td>Título de una obra citada</td></tr>
+        <tr><td><code>&lt;kbd&gt;</code></td><td>Entrada de teclado del usuario</td></tr>
+        <tr><td><code>&lt;figure&gt;</code> / <code>&lt;figcaption&gt;</code></td><td>Figura con su leyenda descriptiva</td></tr>
+        <tr><td><code>&lt;blockquote&gt;</code></td><td>Cita extensa de otra fuente</td></tr>
+        <tr><td><code>&lt;picture&gt;</code></td><td>Contenedor para imágenes responsivas con múltiples fuentes</td></tr>
+      </tbody>
+    </table>
+
+    <h4>Etiquetas Deprecated</h4>
+    <p>Etiquetas obsoletas según el estándar HTML5. Deben evitarse; usar la alternativa moderna indicada.</p>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Descripción</th>
+          <th>Alternativa Moderna</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><code>&lt;font&gt;</code></td><td>Definía fuente, tamaño y color del texto</td><td>CSS: <code>font-family</code>, <code>font-size</code>, <code>color</code></td></tr>
+        <tr><td><code>&lt;center&gt;</code></td><td>Centraba el contenido horizontalmente</td><td>CSS: <code>text-align: center</code> o <code>margin: auto</code></td></tr>
+        <tr><td><code>&lt;marquee&gt;</code></td><td>Texto o contenido animado con desplazamiento</td><td>CSS animations / <code>@keyframes</code></td></tr>
+        <tr><td><code>&lt;blink&gt;</code></td><td>Texto parpadeante (nunca fue estándar W3C)</td><td>CSS: <code>animation</code> con <code>opacity</code></td></tr>
+        <tr><td><code>&lt;strike&gt;</code></td><td>Texto tachado sin semántica de eliminación</td><td><code>&lt;del&gt;</code> (eliminado) o <code>&lt;s&gt;</code> (irrelevante)</td></tr>
+        <tr><td><code>&lt;big&gt;</code></td><td>Texto más grande que el tamaño base</td><td>CSS: <code>font-size</code></td></tr>
+        <tr><td><code>&lt;frame&gt;</code> / <code>&lt;frameset&gt;</code></td><td>Dividía la ventana del navegador en marcos</td><td><code>&lt;iframe&gt;</code> o diseño CSS moderno</td></tr>
+        <tr><td><code>&lt;acronym&gt;</code></td><td>Marcaba acrónimos (superpuesto con &lt;abbr&gt;)</td><td><code>&lt;abbr title="..."&gt;</code></td></tr>
+        <tr><td><code>&lt;applet&gt;</code></td><td>Embebía applets Java en la página</td><td><code>&lt;object&gt;</code> o <code>&lt;embed&gt;</code></td></tr>
+        <tr><td><code>&lt;basefont&gt;</code></td><td>Definía la fuente base del documento</td><td>CSS en el selector <code>body</code> o <code>:root</code></td></tr>
+        <tr><td><code>&lt;tt&gt;</code></td><td>Texto en fuente de teletipo (monoespaciada)</td><td><code>&lt;code&gt;</code>, <code>&lt;kbd&gt;</code> o CSS: <code>font-family: monospace</code></td></tr>
+      </tbody>
+    </table>
 
     <h3>Atributos comunes</h3>
     <table border="1">
